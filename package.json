@@ -1,0 +1,11 @@
+{
+  "name": "learnn-coding-challenge",
+  "version": "1.0.0",
+  "description": "Soluzione al primo step di selezione Learnn: FooBar e Carta/Forbice/Sasso.",
+  "scripts": {
+    "foobar": "node foobar/foobar.js",
+    "rps": "node rock-paper-scissors/cli.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
